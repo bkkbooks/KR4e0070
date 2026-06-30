@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/krp/v1/juan/85
+seq: 85
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_085-1a, image: WYG1234/WYG1234-0492c.png}
+body:
+  text: 滎陽外史集巻八十五明鄭真撰闕滎陽外史集巻八十五
+  hash: sha256:3a9277b89371acad9c88507be167fdc1e19dfb5c033270100d95c614a7bab6de
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷八十五
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_085.txt
+hash: sha256:fe257582ac52048f28922da7f5328f31fbba46568ad986bef29c8400a7ef8d32

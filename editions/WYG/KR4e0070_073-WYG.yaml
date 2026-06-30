@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/WYG/v1/juan/73
+seq: 73
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_073-1a, image: WYG1234/WYG1234-0486c.png}
+body:
+  text: 滎陽外史集巻七十三明鄭真撰闕滎陽外史集巻七十三
+  hash: sha256:7337299c7b3c574b3bb450434870c4a1f5447d69d126e749e9d3f3e82f20843f
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷七十三
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_073.txt
+hash: sha256:8112d98b16846f61a3f6679facab71b152a3d888e09358001226a98056902382

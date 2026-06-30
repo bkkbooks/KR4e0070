@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/WYG/v1/juan/18
+seq: 18
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_018-1a, image: WYG1234/WYG1234-0076c.png}
+body:
+  text: 滎陽外史集巻十八明鄭真撰闕滎陽外史集巻十八
+  hash: sha256:9eba91f77d8a4456e98094457c4a43a8fea17fd6f2559d3b2cc7d18d1d27c3d4
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷十八
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_018.txt
+hash: sha256:99f397abc81d6d432c3f32777023a307f55438131d250e714a42766b411d66dc

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/WYG/v1/juan/88
+seq: 88
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_088-1a, image: WYG1234/WYG1234-0500a.png}
+body:
+  text: 滎陽外史集巻八十八明鄭真撰六言題畫綵雲影動丹崖皓月光寒珠樹待君載我扁舟萬里瀛洲歸去題山水畫疊嶂宻雲深樹前溪流水長橋天外鳥飛斜日蹇驢歸興逍遥重重石逕雲林灑灑竹窓松屋隠君試問何如高詠考槃在谷便面縹緲雲山薄暮微茫野水清秋為問讀書千巻何如把釣扁舟題東坡墨竹湘水遥憐帝子彭城恍遇坡翁看畫不求形似筆端自有清風颯颯凉聲欲暮蕭蕭勁氣先秋笑問黄茅岡上誰知太守風流蕃邦進象二首名應周詩五輅耳聞舜韶八音共向瑶階率舞九重喜動天心廣鼻深通兩竅長牙白聳雙尖沐浴天家雨露貢來南海蕃暹山水畫逺嶂白雲天半斷橋流水村孤高樹門前成列人來試問吾廬題畫六月炎州如火秖思林下清風千里湘江帝子夜來遺佩玲瓏題卓民吉畫扇面貽葉太守天外雲霞欲曙山中樓閣先秋借問蹇驢雙去何如舴艋同遊題畫萬仞蒼崖璧立雙溪碧水環流過眼浮塵滚滚山中好度春秋滎陽外史集巻八十八
+  hash: sha256:47aa0bf48420bdc56d96e588f9331790665e6d7c0e468146eb7e263c588931e7
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷八十八
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_088.txt
+hash: sha256:e9d2a439dfb50a53165ecfb5e109774c7aebc5b0ae25f45f5122616f939cb739

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/krp/v1/juan/2
+seq: 2
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_002-1a, image: WYG1234/WYG1234-0003a.png}
+body:
+  text: 滎陽外史集巻二明鄭真撰闕滎陽外史集巻二
+  hash: sha256:b00f91862e2be740cd3d4914daeb58e542fc097912264cf10e5a41570ebec525
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷二
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_002.txt
+hash: sha256:df0a224c3c433739645d70b2917c0336e7cdca3b9f95325cea9ca6e984c35b9d

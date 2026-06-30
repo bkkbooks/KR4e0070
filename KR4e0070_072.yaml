@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/krp/v1/juan/72
+seq: 72
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_072-1a, image: WYG1234/WYG1234-0486a.png}
+body:
+  text: 滎陽外史集巻七十二明鄭真撰闕滎陽外史集巻七十二
+  hash: sha256:0e5fbb23d66c5d316566a77b702f7c88b713f6680b95f9657dae9cee8ea295c7
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷七十二
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_072.txt
+hash: sha256:718be1bce38fa301c38e21d63df20455335bb7cae6dd552cad67be3c2e4a1b49

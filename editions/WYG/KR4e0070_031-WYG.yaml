@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/WYG/v1/juan/31
+seq: 31
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_031-1a, image: WYG1234/WYG1234-0166c.png}
+body:
+  text: 滎陽外史集巻三十一明鄭真撰闕滎陽外史集巻三十一
+  hash: sha256:4d71f4fdd496b58a592488c65ce671ed42b0bc791f025c19aeb81870893d383c
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷三十一
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_031.txt
+hash: sha256:6a650cf3c15f7b948d2f8e9933e5074f098c0ebe0bc3a8fa827aed87ca24125d

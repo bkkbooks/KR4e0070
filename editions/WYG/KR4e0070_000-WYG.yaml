@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部六
+  hash: sha256:859be96469d41da55102a3ac10450a959c78b164b3aa3213a08844c2a3407181
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_000-1a, image: WYG1234/WYG1234-0001a.png}
+body:
+  text: 滎陽外史集别集類五明提要臣等謹案滎陽外史集一百巻明鄭真撰真字千之鄞縣人成化四明郡志稱其研窮六籍尤長于春秋吳澄嘗䇿以治道十二事皆經史之雋永真答之無凝滯洪武四年鄉試第一授臨淮縣教諭陞廣信府教授真與兄駒弟鳯並以文學擅名真尤以古文著初與金華宋濂聲價相埓嘗與濂共作裴中著存堂記真文先成濂為之閣筆後濂致位通顯黼黻廟廊真偃蹇卑棲以學官沒世故聲華閴寂傳述者稀今觀所録不能與濂並騖詞壇而義有根柢詞有軌度與濂實可肩隨未可以名位之升沈定文章之優劣也原集百巻明代已佚其三十巻今所存者亦多殘缺失次訛不勝乙或至於不可句讀殆世不甚傳故莫為是正其不全佚者幸耳今推騐文句各為校定其必不可通者則仍原本録之庶不失闕疑之義焉乾隆四十六年十月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:2d101fc8ffb99864cde0c669459aa522782f1def5eb05be5150e5a825b23e5b5
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_000.txt
+hash: sha256:433d74f862d891bda703e625d8a7720dc1425a9c95d7fe65f217a150e54fcb1f

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/WYG/v1/juan/76
+seq: 76
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_076-1a, image: WYG1234/WYG1234-0488a.png}
+body:
+  text: 滎陽外史集巻七十六明鄭真撰闕滎陽外史集巻七十六
+  hash: sha256:1540c5fbfd65ef9ceae45aae63366426ef856d037e8ebe48bf063302ed240201
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷七十六
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_076.txt
+hash: sha256:bb4207ed96df7455c8ee299d7dbe1e60d41f2e805ef68f87c8aed7f59cb5287e

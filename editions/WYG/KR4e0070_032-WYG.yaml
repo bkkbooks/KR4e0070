@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/WYG/v1/juan/32
+seq: 32
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_032-1a, image: WYG1234/WYG1234-0167a.png}
+body:
+  text: 滎陽外史集巻三十二明鄭真撰闕滎陽外史集巻三十二
+  hash: sha256:73856352c304e7a0eb9f64f17df202e27e05933a060fb8dc2a551d4a43440b2c
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷三十二
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_032.txt
+hash: sha256:74c31f7963e0ab9b7701005e0e8a7e385b50ef43dd2e88ca0676770a43bed427

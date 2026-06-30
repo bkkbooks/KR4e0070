@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/WYG/v1/juan/69
+seq: 69
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_069-1a, image: WYG1234/WYG1234-0484c.png}
+body:
+  text: 滎陽外史集巻六十九明鄭真撰闕滎陽外史集巻六十九
+  hash: sha256:21f796cb892e9c9bbbda369b8e426508ec04ee01fa152666224225dd73c013b0
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷六十九
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_069.txt
+hash: sha256:e8b21e806afaec22c619b2d968fa0eeb3e654bc153ddf4ac4a93ee23cfce997f

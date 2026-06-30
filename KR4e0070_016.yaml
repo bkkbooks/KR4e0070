@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0070/krp/v1/juan/16
+seq: 16
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_016-1a, image: WYG1234/WYG1234-0075c.png}
+body:
+  text: 滎陽外史集巻十六明鄭真撰闕滎陽外史集巻十六
+  hash: sha256:0c2e6a6ae82b98ef6c95bb829e018e4e2628f8dcb02eefb8fe7da4c9e5c6eeb7
+metadata:
+  title: 滎陽外史集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:18:22.007490'
+  juan_title: 卷十六
+  source:
+    repository: kanripo
+    path: KR4e0070/KR4e0070_016.txt
+hash: sha256:a45ae795b624182c3f9d8be21a231f4771731ef52820fe19cf584ff7bb6bfe1c
