@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_014-1a, image: WYG1234/WYG1234-0074c.png}
 body:
-  text: 滎陽外史集巻十四明鄭真撰闕滎陽外史集巻十四
-  hash: sha256:73dce56986b52e2866ed81acec8a59618ce05137c1d2dcad2a1eff89e94a57e5
+  text: 滎陽外史集卷十四明鄭真撰闕滎陽外史集卷十四
+  hash: sha256:5f6b443b073c400d8753f114ab9e3e206f95a912daffbfeb55f50926dd819e4a
 metadata:
   title: 滎陽外史集
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR4e0070/KR4e0070_014.txt
-hash: sha256:787734809b363dc75e6cee3a624cf8e5b82e57bc0a6ffa2bda2000aa815d79de
+hash: sha256:ebd55430c9f340554bce719a9ab191b7d691527c8cfeb14720133c2ae9ff98c0

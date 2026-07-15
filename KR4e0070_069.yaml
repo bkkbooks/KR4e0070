@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR4e0070_WYG_069-1a, image: WYG1234/WYG1234-0484c.png}
 body:
-  text: 滎陽外史集巻六十九明鄭真撰闕滎陽外史集巻六十九
-  hash: sha256:21f796cb892e9c9bbbda369b8e426508ec04ee01fa152666224225dd73c013b0
+  text: 滎陽外史集卷六十九明鄭真撰闕滎陽外史集卷六十九
+  hash: sha256:08d773169e0c3fa7ada787cea2b760d0edcd99963f02dceade6139f50436e474
 metadata:
   title: 滎陽外史集
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR4e0070/KR4e0070_069.txt
-hash: sha256:9d4980f6bee29952f4c936842ec5abe3dc11887ee7c5540fa555caf5a6705658
+hash: sha256:f9fc52dcfe4c7f5a245725bf0ff03e46e0b9af7fc8c24026a96a8c27fa064c51
