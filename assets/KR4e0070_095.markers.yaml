@@ -350,6 +350,7 @@ markers:
   - {type: line-break, offset: 1093, content: '', id: KR4e0070_WYG_095-5a01}
   - {type: indent, offset: 1093, content: 　　, id: KR4e0070_krp_095-bkkind16}
   - {type: punctuation, offset: 1095, content: (, id: KR4e0070_krp_095-bkkpn1}
+  - {type: voice, offset: 1095, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 1096, content: /, id: KR4e0070_krp_095-bkkpn2}
   - {type: punctuation, offset: 1096, content: ), id: KR4e0070_krp_095-bkkpn3}
   - {type: substitution, offset: 1103, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17353}}
@@ -472,6 +473,7 @@ markers:
   - {type: line-break, offset: 1460, content: '', id: KR4e0070_WYG_095-6a07}
   - {type: indent, offset: 1460, content: 　　, id: KR4e0070_krp_095-bkkind26}
   - {type: punctuation, offset: 1471, content: (, id: KR4e0070_krp_095-bkkpn4}
+  - {type: voice, offset: 1471, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 1472, content: /, id: KR4e0070_krp_095-bkkpn5}
   - {type: punctuation, offset: 1472, content: ), id: KR4e0070_krp_095-bkkpn6}
   - {type: indent, offset: 1472, content: 　　　, id: KR4e0070_krp_095-bkkind27}
@@ -555,6 +557,7 @@ markers:
       ', id: KR4e0070_krp_095-bkkkrnewl113}
   - {type: line-break, offset: 1695, content: '', id: KR4e0070_WYG_095-7a06}
   - {type: punctuation, offset: 1709, content: (, id: KR4e0070_krp_095-bkkpn7}
+  - {type: voice, offset: 1709, length: 14, name: note, id: n3}
   - {type: punctuation, offset: 1716, content: /, id: KR4e0070_krp_095-bkkpn8}
   - {type: punctuation, offset: 1723, content: ), id: KR4e0070_krp_095-bkkpn9}
   - {type: 'kr:newline', offset: 1723, content: '
@@ -882,4 +885,4 @@ markers:
 
       ', id: KR4e0070_krp_095-bkkkrnewl179}
   back: []
-hash: sha256:20bf3a91dc19fec83e6a86818f2a0c996abb41b680e446d81ff116eab542b833
+hash: sha256:7f4c990a4ed8dd8ad8627f2eb6ea6375baa6ae03f13267342522ee75c0b25f85
